@@ -12,9 +12,9 @@
 | Páginas | Portada, Contacto y artículo liga-futbol |
 | Métodos | Pruebas de Joana en Chrome/Windows, teclado, ratón, axe, HeadingsMap y revisión de código con ChatGPT |
 | Estado | Listo para revisar; sin envío al campus |
-| Implementación | No se han aplicado correcciones al producto |
+| Implementación | Correcciones parciales aplicadas en CP1, CP5 y CP6; ver verificación |
 
-**Informe completo con capturas, propuestas y reflexión:** [docs/INFORME_FINAL.md](docs/INFORME_FINAL.md).
+**Informe con diagnóstico inicial y actualización:** [docs/INFORME_FINAL.md](docs/INFORME_FINAL.md).
 
 **Comprobaciones realizadas y pendientes:** [CHECKLIST.md](CHECKLIST.md).
 
@@ -24,14 +24,14 @@ El objetivo es poder leer noticias y contactar con la redacción con distintas c
 
 ## Registro por checkpoint
 
-Estado de implementación de todos los hallazgos: **Pendiente**. «Revisado» en la checklist significa que se hizo una comprobación, no que el criterio se cumple.
+Estado actualizado tras las correcciones: **Corregida en el alcance indicado**, **Parcial** o **Pendiente**. Corregida significa que se aplicó y verificó la solución descrita en [VERIFICACION.md](docs/VERIFICACION.md); no declara conformidad global. La revisión de Joana con lector de pantalla sigue pendiente.
 
 ### Checkpoint 1
 
 | Hallazgo | Gravedad propuesta | Estado |
 |---|---|---|
-| C1.1 · AMÉRICA tiene contraste insuficiente | Alta | Pendiente |
-| C1.2 · Errores y requisitos dependen del color | Alta | Pendiente |
+| C1.1 · AMÉRICA tiene contraste insuficiente | Alta | Corregida en alcance documentado |
+| C1.2 · Errores y requisitos dependen del color | Alta | Corregida en alcance documentado |
 
 Detalle de ubicación, criterio WCAG, evidencia y propuesta: [informe completo](docs/INFORME_FINAL.md).
 
@@ -70,9 +70,9 @@ Detalle de ubicación, criterio WCAG, evidencia y propuesta: [informe completo](
 
 | Hallazgo | Gravedad propuesta | Estado |
 |---|---|---|
-| C5.1 · Tres botones sin nombre accesible | Alta | Pendiente |
+| C5.1 · Tres botones sin nombre accesible | Alta | Parcial |
 | C5.2 · Enlaces de pie sin propósito real | Alta | Pendiente |
-| C5.3 · Acciones sin teclado y foco invisible | Crítica | Pendiente |
+| C5.3 · Acciones sin teclado y foco invisible | Crítica | Parcial |
 | C5.4 · Newsletter sin gestión modal | Alta | Pendiente |
 
 Detalle de ubicación, criterio WCAG, evidencia y propuesta: [informe completo](docs/INFORME_FINAL.md).
@@ -81,11 +81,11 @@ Detalle de ubicación, criterio WCAG, evidencia y propuesta: [informe completo](
 
 | Hallazgo | Gravedad propuesta | Estado |
 |---|---|---|
-| C6.1 · Etiquetas ausentes o no asociadas | Alta | Pendiente |
-| C6.2 · Motivo y acciones son controles simulados | Crítica | Pendiente |
-| C6.3 · Errores genéricos y requisitos ocultos | Alta | Pendiente |
-| C6.4 · Borrado de datos a los dos minutos | Crítica | Pendiente |
-| C6.5 · CAPTCHA visual de demostración | Alta | Pendiente |
+| C6.1 · Etiquetas ausentes o no asociadas | Alta | Corregida en alcance documentado |
+| C6.2 · Motivo y acciones son controles simulados | Crítica | Corregida en alcance documentado |
+| C6.3 · Errores genéricos y requisitos ocultos | Alta | Corregida en alcance documentado |
+| C6.4 · Borrado de datos a los dos minutos | Crítica | Corregida en alcance documentado |
+| C6.5 · CAPTCHA visual de demostración | Alta | Corregida en alcance documentado |
 
 Detalle de ubicación, criterio WCAG, evidencia y propuesta: [informe completo](docs/INFORME_FINAL.md).
 
@@ -99,7 +99,7 @@ La IA propuso alternativas y cambios semánticos; Joana contrastó con ratón, t
 
 ## Limitaciones conocidas
 
-Persisten todas las barreras descritas en el informe. No se ha comprobado con NVDA/VoiceOver, usuarios con discapacidad, zoom real al 200 %, envío válido ni una solución aplicada. El temporizador y la ausencia de acciones del podcast se confirmaron en código, sin inventar una prueba cronometrada o audio publicado.
+Persisten los hallazgos marcados como pendientes y las partes no corregidas de los parciales. La newsletter, el podcast, los encabezados, los alt y el reflujo siguen pendientes. El motor de búsqueda y el control IR siguen sin implementarse. No se ha comprobado con NVDA/VoiceOver, usuarios con discapacidad ni zoom real al 200 %. La solución aplicada se verificó con 12 comprobaciones de Playwright/Chromium y capturas. Se validó el éxito de la demostración, sin envío real ni backend. El temporizador se eliminó; se comprobó la conservación de datos tras 121 segundos con reloj virtual de Playwright. El podcast sigue sin acciones ni audio asociado. Estas pruebas no se atribuyen a una comprobación manual de Joana.
 
 ## Cómo informar de una barrera
 
@@ -113,11 +113,31 @@ Contrastamos las capturas de axe y HeadingsMap con el código.
 Corregí con Elements la confusión de la IA entre Juegos y podcast.
 Un sombreado gris no bastó para confirmar el uso con teclado.
 Validé las imágenes sin atribuir a las personas papeles no comprobados.
-No he aplicado mejoras ni probado con un lector de pantalla.
+He aplicado mejoras parciales con ayuda de IA; queda probarlas con lector de pantalla.
 Diseñaría etiquetas, errores, foco y alternativas antes del desarrollo.
 
 ## Historial
 
 | Fecha | Cambio | Alcance |
 |---|---|---|
-| 02/12/2026 | Documentación de la auditoría y checklist de revisión | Checkpoints 1-6 y prueba complementaria de reflujo; sin cambios en src ni index.html |
+| 02/12/2026 | Diagnóstico inicial y documentación | Checkpoints 1-6 y reflujo, antes de corregir |
+| 02/12/2026 | Implementación parcial y verificación | Contraste, foco, búsqueda y formulario; 12 comprobaciones en Chromium correctas |
+
+
+## Correcciones realmente aplicadas y verificadas (02/12/2026)
+
+| Cambio | Antes | Después y verificación | Referencia |
+|---|---|---|---|
+| Contraste de AMÉRICA/ENGLISH | #aaa sobre blanco, 2,32:1 | #767676 sobre blanco, 4,54:1; color computado comprobado en Chromium | WCAG 1.4.3 |
+| Foco | outline:none global | outline de 3 px #005fcc; Tab/Mayús+Tab en lupa y foco al email comprobados | WCAG 2.4.7 |
+| Lupa | Sin nombre | Abrir/Cerrar búsqueda y aria-expanded; Enter abre/cierra; campo con etiqueta | WCAG 4.1.2 |
+| Campos de Contacto | Placeholders; ids duplicados y etiquetas sin asociación | Etiquetas persistentes, ids únicos, autocomplete, radios con fieldset/legend | WCAG 1.3.1, 1.3.5 y 3.3.2 |
+| Motivo y acciones | div con clic | select, botones, checkbox y archivo nativos; teclado y reset comprobados | WCAG 2.1.1 y 4.1.2 |
+| Errores | Aviso genérico y rojo | Resumen con enlaces, mensajes locales, aria-invalid/describedby, foco y datos conservados | WCAG 1.4.1, 3.3.1 y 3.3.3 |
+| Temporizador | Borraba los datos cada 120 s | Eliminado; 121 s virtuales sin pérdida del nombre | WCAG 2.2.1 |
+| CAPTCHA | Imagen sin alternativa y código sin validar | Retirado de la demo; no se afirma que exista protección anti-bots | WCAG 1.1.1 en el componente retirado |
+| Confirmación | Solo ✓ | Explica validación de prueba, sin mensaje/archivo enviado; foco comprobado | Claridad y gestión del foco |
+
+Capturas antes/después, resultados, pasos de repetición y límites: [VERIFICACION.md](docs/VERIFICACION.md).
+
+Los commits se separan por checkpoint y se integran en la rama de entrega. El escaneo original 112/114 corresponde a la versión previa; no se ha repetido un escaneo completo de axe sobre esta versión.

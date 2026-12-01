@@ -12,8 +12,9 @@ Revisión: 02/12/2026. **Una casilla marcada significa comprobación realizada, 
 - [x] CP6: revisar etiquetas, formatos, temporizador, CAPTCHA y acciones del formulario en código.
 - [x] Complementaria: observar el reflujo a 484 y 320 píxeles CSS.
 - [x] Documentar hallazgos, propuestas, evidencias, límites y reflexión en ACCESSIBILITY.md y docs/INFORME_FINAL.md.
-- [ ] Aplicar las propuestas al producto (opcional para esta entrega; no realizado).
-- [ ] Repetir las pruebas sobre una versión corregida.
+- [x] Aplicar una selección de propuestas de CP1, CP5 y CP6 (corrección parcial; quedan otros hallazgos).
+- [x] Verificar las correcciones con 12 comprobaciones de Playwright/Chromium; capturas y resultados en docs/VERIFICACION.md.
+- [ ] Repetir manualmente con Joana las pruebas en la versión corregida y con lector de pantalla.
 - [ ] Probar con lector de pantalla.
 - [ ] Probar zoom real al 200 % y navegación sin CSS.
 - [ ] Revisar con Joana la reflexión y enviar la entrega a la profesora.
@@ -585,3 +586,4 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 </details>
+

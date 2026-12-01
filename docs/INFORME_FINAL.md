@@ -1,3 +1,13 @@
+# Actualización tras aplicar correcciones - 02/12/2026
+
+Se han aplicado y verificado cambios parciales de CP1 (contraste), CP5 (foco y búsqueda) y CP6 (formulario). El registro vigente de estados es [ACCESSIBILITY.md](../ACCESSIBILITY.md).
+
+**Leer primero:** [correcciones, capturas antes/después y pruebas](VERIFICACION.md).
+
+La auditoría que sigue documenta **el diagnóstico inicial, anterior a estas correcciones**. Sus estados pendientes y sus frases sobre ausencia de implementación describen esa versión inicial, no la versión actual de esta rama. El PDF actualizado añade el registro de correcciones antes del diagnóstico original.
+
+---
+
 # La auditoría final
 
 La Crónica Diaria
@@ -520,3 +530,4 @@ Trazabilidad visual: E01 escaneo; E02 contraste; E03 encabezados; E05 foto; E06 
 E04 · Leer más abre la noticia de fútbol correcta; su titular no figura en HeadingsMap.
 
 ![Captura de la prueba 11: image(20261201-233036).webp](evidencias/evidencia-11.jpg)
+

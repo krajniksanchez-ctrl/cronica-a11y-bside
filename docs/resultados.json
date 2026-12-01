@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-02",
+  "browser": "158.0.8127.0",
+  "method": "Playwright, Chromium headless, viewport 1280x1000. Recursos externos bloqueados igual en ambas versiones. Sin NVDA ni axe.",
+  "checks": [
+    {
+      "name": "Color AMÉRICA",
+      "status": "pass",
+      "detail": "rgb(118, 118, 118)"
+    },
+    {
+      "name": "Foco de búsqueda con Tab",
+      "status": "pass",
+      "detail": {
+        "style": "solid",
+        "width": "3px",
+        "color": "rgb(0, 95, 204)"
+      }
+    },
+    {
+      "name": "Búsqueda: nombre y estado",
+      "status": "pass",
+      "detail": "Abrir/Cerrar; Enter; campo etiquetado. No se ha implementado el motor de búsqueda ni IR."
+    },
+    {
+      "name": "Etiquetas asociadas",
+      "status": "pass",
+      "detail": [
+        {
+          "id": "nombre",
+          "labels": [
+            "Nombre (obligatorio)"
+          ]
+        },
+        {
+          "id": "apellidos",
+          "labels": [
+            "Apellidos (opcional)"
+          ]
+        },
+        {
+          "id": "email",
+          "labels": [
+            "Email (obligatorio)"
+          ]
+        },
+        {
+          "id": "telefono",
+          "labels": [
+            "Teléfono (opcional)"
+          ]
+        },
+        {
+          "id": "dni",
+          "labels": [
+            "Documento (obligatorio)"
+          ]
+        },
+        {
+          "id": "motivo",
+          "labels": [
+            "Motivo (obligatorio)"
+          ]
+        },
+        {
+          "id": "",
+          "labels": [
+            "Email"
+          ]
+        },
+        {
+          "id": "",
+          "labels": [
+            "Teléfono"
+          ]
+        },
+        {
+          "id": "",
+          "labels": [
+            "No contactar"
+          ]
+        },
+        {
+          "id": "fecha",
+          "labels": [
+            "Fecha del suceso (opcional)"
+          ]
+        },
+        {
+          "id": "mensaje",
+          "labels": [
+            "Mensaje (obligatorio)"
+          ]
+        },
+        {
+          "id": "archivo",
+          "labels": [
+            "Archivo adjunto (opcional)"
+          ]
+        },
+        {
+          "id": "accept",
+          "labels": [
+            "Acepto usar datos de prueba en esta demostración (obligatorio)."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Etiqueta persistente",
+      "status": "pass",
+      "detail": "Nombre permanece visible al introducir texto."
+    },
+    {
+      "name": "Errores específicos y foco",
+      "status": "pass",
+      "detail": "5 errores tras nombre rellenado; foco en resumen, enlace al email; nombre conservado."
+    },
+    {
+      "name": "Motivo con teclado",
+      "status": "pass",
+      "detail": "select nativo; flecha abajo + Enter selecciona Enviar una pista."
+    },
+    {
+      "name": "Preferencia con teclado",
+      "status": "pass",
+      "detail": "No contactar se selecciona con Espacio y tiene etiqueta."
+    },
+    {
+      "name": "Conservación tras 121 s",
+      "status": "pass",
+      "detail": "Reloj virtual de Playwright; campos conservados; no es espera manual de Joana."
+    },
+    {
+      "name": "Borrar restaura todo",
+      "status": "pass",
+      "detail": "Campos, radios, aceptación, errores y archivo reiniciados."
+    },
+    {
+      "name": "Adjunto con límite",
+      "status": "pass",
+      "detail": "Archivo mayor de 5 MB genera error específico y se puede retirar."
+    },
+    {
+      "name": "Éxito de demostración",
+      "status": "pass",
+      "detail": "Mensaje explícito, foco en confirmación, cero POST."
+    }
+  ]
+}

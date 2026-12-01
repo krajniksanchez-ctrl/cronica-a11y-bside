@@ -4,7 +4,11 @@
 - [Informe completo con capturas y propuestas](docs/INFORME_FINAL.md)
 - [Checklist de comprobaciones y pendientes](CHECKLIST.md)
 
-Documentación preparada el 02/12/2026. No se han aplicado correcciones al producto; este commit solo registra la auditoría. El PDF de entrega está disponible en la conversación con Joana. El contenido que sigue pertenece al proyecto docente original.
+Actualización del 02/12/2026: correcciones parciales aplicadas en CP1, CP5 y CP6, compiladas y verificadas con Playwright/Chromium.
+
+- [Qué se ha corregido, capturas antes/después y pruebas](docs/VERIFICACION.md)
+
+Quedan barreras pendientes: no se declara conformidad global. La demo docente enlazada más abajo pertenece a Alena y no contiene estos cambios. El PDF de entrega está disponible en la conversación con Joana. El contenido que sigue pertenece al proyecto docente original.
 
 ---
 
@@ -264,3 +268,4 @@ src/
 ---
 
 Proyecto educativo sin relación con ningún medio de comunicación real.
+
