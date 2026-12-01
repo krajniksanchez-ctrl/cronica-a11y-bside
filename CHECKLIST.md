@@ -1,3 +1,29 @@
+# Seguimiento de comprobaciones - Joana Sánchez Díez
+
+Revisión: 02/12/2026. **Una casilla marcada significa comprobación realizada, no criterio superado ni barrera corregida.** No se declaran completadas todas las pautas de la guía docente que sigue más abajo.
+
+- [x] CP1: medir el ejemplo AMÉRICA con axe y revisar dependencia del color en errores.
+- [x] CP2: revisar encabezados de portada y artículo con HeadingsMap; contrastar landmarks, idioma y título en código.
+- [x] CP3: revisar instrucciones sensoriales, lenguaje y truncamiento; comprobar un Leer más con ratón.
+- [x] CP4: revisar avisos de alt ausente con axe, alternativas genéricas en código y gráfico sin equivalente completo.
+- [x] CP5: localizar los tres botones sin nombre; probar podcast, búsqueda y newsletter; contrastar semántica y foco con código.
+- [x] CP5: buscar disabled/aria-disabled en src (sin coincidencias; no confundir controles inertes con deshabilitados).
+- [x] CP6: enviar vacío; observar errores; comprobar desaparición de etiquetas Nombre y Código; probar Motivo con teclado y ratón.
+- [x] CP6: revisar etiquetas, formatos, temporizador, CAPTCHA y acciones del formulario en código.
+- [x] Complementaria: observar el reflujo a 484 y 320 píxeles CSS.
+- [x] Documentar hallazgos, propuestas, evidencias, límites y reflexión en ACCESSIBILITY.md y docs/INFORME_FINAL.md.
+- [ ] Aplicar las propuestas al producto (opcional para esta entrega; no realizado).
+- [ ] Repetir las pruebas sobre una versión corregida.
+- [ ] Probar con lector de pantalla.
+- [ ] Probar zoom real al 200 % y navegación sin CSS.
+- [ ] Revisar con Joana la reflexión y enviar la entrega a la profesora.
+
+## Guía docente original
+
+Se conserva íntegra y sin marcar sus casillas para no atribuir comprobaciones no realizadas. Algunas tareas de esta guía amplían el alcance de la entrega final.
+
+---
+
 # Checklist de accesibilidad
 
 > [!NOTE]

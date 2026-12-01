@@ -1,3 +1,13 @@
+# Entrega de auditoría - Joana Sánchez Díez
+
+- [Registro de auditoría por checkpoint](ACCESSIBILITY.md)
+- [Informe completo con capturas y propuestas](docs/INFORME_FINAL.md)
+- [Checklist de comprobaciones y pendientes](CHECKLIST.md)
+
+Documentación preparada el 02/12/2026. No se han aplicado correcciones al producto; este commit solo registra la auditoría. El PDF de entrega está disponible en la conversación con Joana. El contenido que sigue pertenece al proyecto docente original.
+
+---
+
 # La Crónica Diaria — proyecto de prácticas de accesibilidad
 
 > [!WARNING]
