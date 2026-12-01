@@ -10,12 +10,13 @@ export default function TopBar() {
         <div className="icon-btn" onClick={() => setMenuOpen(!menuOpen)}>
           <svg width="18" height="18" viewBox="0 0 18 18"><rect y="2" width="18" height="2" fill="#333" /><rect y="8" width="18" height="2" fill="#333" /><rect y="14" width="18" height="2" fill="#333" /></svg>
         </div>
-        <button className="icon-btn" onClick={() => setSearchOpen(!searchOpen)}>
-          <svg width="16" height="16" viewBox="0 0 16 16"><circle cx="6.5" cy="6.5" r="5" stroke="#333" strokeWidth="2" fill="none" /><line x1="10.5" y1="10.5" x2="15" y2="15" stroke="#333" strokeWidth="2" /></svg>
+        <button type="button" className="icon-btn" aria-label={searchOpen ? 'Cerrar búsqueda' : 'Abrir búsqueda'} aria-expanded={searchOpen} aria-controls={searchOpen ? 'busqueda' : undefined} onClick={() => setSearchOpen(!searchOpen)}>
+          <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 16 16"><circle cx="6.5" cy="6.5" r="5" stroke="#333" strokeWidth="2" fill="none" /><line x1="10.5" y1="10.5" x2="15" y2="15" stroke="#333" strokeWidth="2" /></svg>
         </button>
         {searchOpen && (
-          <div className="search-box">
-            <input type="text" placeholder="Buscar" />
+          <div id="busqueda" className="search-box">
+            <label className="sr-only" htmlFor="buscar-noticias">Buscar noticias</label>
+            <input id="buscar-noticias" type="search" placeholder="Buscar" />
             <div className="search-go">IR</div>
           </div>
         )}
