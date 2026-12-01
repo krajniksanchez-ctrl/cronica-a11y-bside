@@ -25,7 +25,7 @@ ul, ol { list-style: none; }
   background: none; border: 0; cursor: pointer;
 }
 .edition-links { display: flex; gap: 10px; font-size: 10px; letter-spacing: .06em; }
-.edition { color: #aaa; cursor: pointer; }
+.edition { color: #767676; cursor: pointer; }
 .edition.active { color: #333; font-weight: 700; }
 .search-box { display: flex; align-items: center; gap: 6px; }
 .search-box input { border: 1px solid #e2e2e2; padding: 4px 8px; font-size: 12px; width: 180px; }
